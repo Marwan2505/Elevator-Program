@@ -1,2 +1,2 @@
 # Elevator-Program
-Elevator Program, C++
+Elevator Program, C++ and Qt Software
